@@ -1,0 +1,17 @@
+{
+ "name": "vla4_spatialvla",
+ "group": "P4_VLA",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "below the mean action, repeated outputs equal",
+ "metric": "normalised action error, open loop (lower is better)",
+ "value": 0.4763,
+ "chance": 0.7098,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.07,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-31 08:38",
+ "notes": "SpatialVLA 4B (Qu et al. 2025), Bridge fine-tune, action grid tokens and 3D position encoding from an estimated depth map; weights IPEC-COMMUNITY/spatialvla-4b-224-sft-bridge; 200 frames of 10 Bridge episodes; error per dimension [0.46, 0.41, 0.44, 0.65, 0.68, 0.54, 0.16], correlation [0.75, 0.81, 0.79, 0.5, 0.51, 0.62, 0.83]; peak VRAM 7.8 GiB; seed 777"
+}
